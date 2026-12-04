@@ -1,0 +1,1 @@
+# Fuck-Trading-View
