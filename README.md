@@ -2,6 +2,18 @@
 
 Based on [OpenCharts](https://github.com/dylanpersonguy/OpenCharts) by dylanpersonguy, used under the MIT License (see [LICENSE](LICENSE) and [NOTICE](NOTICE)).
 
+## Mac app
+
+Build a native macOS app (Apple Silicon and Intel, macOS 12+). Needs Node 20+ and the Xcode Command Line Tools.
+
+```bash
+npm ci
+npm run build:mac
+open dist-mac/Fuck-Trading-View.app
+```
+
+Drag `dist-mac/Fuck-Trading-View.app` into Applications to keep it. The wrapper lives in [`desktop/macos/`](desktop/macos/): a small Swift shell around the same web build, with no Electron.
+
 ---
 
 <div align="center">
